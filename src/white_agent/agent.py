@@ -54,8 +54,8 @@ class GeneralWhiteAgentExecutor(AgentExecutor):
         )
         response = completion(
             messages=messages,
-            model="openai/gpt-4o",
-            custom_llm_provider="openai",
+            model="azure/gpt-4o",
+            custom_llm_provider="azure",
             temperature=0.0,
         )
         next_message = response.choices[0].message.model_dump()  # type: ignore

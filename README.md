@@ -19,7 +19,13 @@ uv sync
 
 ## Usage
 
-First, configure `.env` with `OPENAI_API_KEY=...`, then
+First, configure `.env` with
+```
+AZURE_API_KEY = "..."
+AZURE_API_BASE = "https://datalayer-openai-test.openai.azure.com"
+AZURE_API_VERSION = "2023-12-01-preview"
+```
+then
 
 ```bash
 # Launch complete evaluation

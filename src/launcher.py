@@ -35,8 +35,8 @@ async def launch_evaluation():
     task_config = {
         "env": "retail",
         "user_strategy": "llm",
-        "user_model": "openai/gpt-4o",
-        "user_provider": "openai",
+        "user_model": "azure/gpt-4o",
+        "user_provider": "azure",
         "task_split": "test",
         "task_ids": [1],
     }
